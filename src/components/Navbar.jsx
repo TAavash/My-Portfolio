@@ -23,7 +23,7 @@ const Navbar = () => {
         <a
           href="/Aavash Tamang Resume.pdf"
           download
-          className="rounded-sm flex items-center justify-center 
+          className="mb-2 rounded-sm flex items-center justify-center 
                 bg-gradient-to-r from-red-300 via-slate-500 to-purple-500 
                 bg-clip-text text-3xl tracking-tight text-transparent light:from-blue-500 light:via-green-500 light:to-yellow-500 
                 transition-transform transform hover:scale-110"
