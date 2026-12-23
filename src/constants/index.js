@@ -22,7 +22,7 @@ export const ABOUT_TEXT = `I am a passionate full stack developer with a knack f
 
 export const EXPERIENCES = [
   {
-    date: "May 2024 - Aug 2024",
+    date: "May 2024 - August 2024",
     role: "Full stack Developer",
     company: "PCPS",
     description: [
@@ -33,6 +33,19 @@ export const EXPERIENCES = [
       "Participating in code reviews and providing constructive feedback to other developers.",
     ],
     technologies: ["React.js", "Tailwind.css", "Laravel", "MySQL"],
+  },
+  {
+    date: "July 2025 - November 2025",
+    role: "UI/UX Designer",
+    company: "SRIYOG Consulting",
+    description: [
+      "Designed and prototyped mobile application interfaces including onboarding, navigation, dashboards, and forms",
+      "Developed structured design documentation (sitemaps, user flows, guidelines)",
+      "Led redesign of company mobile app with improved usability and visual consistency",
+      "Collaborated with developers to ensure accurate design implementation",
+      "Iteratively improved designs based on feedback from team and stakeholders",
+    ],
+    technologies: ["Figma", "Wireframing", "Prototyping", "Canva"],
   },
 ];
 

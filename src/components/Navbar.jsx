@@ -21,7 +21,7 @@ const Navbar = () => {
       </div>
       <div className="m-8 flex items-center justify-center gap-4 text-2xl">
         <a
-          href="/Aavash Tamang Resume.pdf"
+          href="\Aavash_Tamang_CV.pdf"
           download
           className="mb-2 rounded-sm flex items-center justify-center 
                 bg-gradient-to-r from-red-300 via-slate-500 to-purple-500 

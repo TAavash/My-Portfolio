@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
-import About from "./components/About";
-import Chatbox from "./components/Chatbox";
+// import About from "./components/About";
+// import Chatbox from "./components/Chatbox";
 import Contact from "./components/Contact";
 import Experience from "./components/Experience";
 import Footer from "./components/Footer";
@@ -37,12 +37,12 @@ const App = () => {
           <div className="container mx-auto px-8">
             <Navbar />
             <Hero />
-            <About />
+            {/* <About /> */}
             <Technologies />
             <Experience />
             <Projects />
             <Contact />
-            <Chatbox />
+            {/* <Chatbox /> */}
             <ThemeToggle />
             <Footer />
           </div>
